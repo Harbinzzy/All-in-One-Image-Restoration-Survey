@@ -49,6 +49,9 @@
 ### 2026
 | Paper | Venue | Link | Code |
 |-------|--------|------|------|
+| SFPrompt: Spatial-frequency dual prompting for lightweight all-in-one medical image restoration<br><sub>Ziyu Liu, Mingyu Liu, Huicen Guo, Xueyu Geng, Qiucen Li, Yuning Cui</sub> | PR 2026 | [Paper](https://doi.org/10.1016/j.patcog.2026.115327) |  |
+| AllFreqNet: A unified frequency-enhanced all-in-one framework for medical image restoration<br><sub>Zhouxian Lu, Xiangyun Hu, Pengwei Dong, Yunfei Zha, Jian Yao, Bo Su</sub> | Knowledge-Based Systems 2026 | [Paper](https://doi.org/10.1016/j.knosys.2026.116882) |  |
+| DocDUR-Net: Degradation-Aware Unified Document Image Restoration<br><sub>Haowei Xu, Peirong Zhang, Xuhan Zheng, Lianwen Jin</sub> | ICIG 2026 | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7192-4_21) |  |
 | SASFormer: Stage-Aware Selective Attention Transformer for All-in-One Blind Image Restoration<br><sub>Xiangpeng Tian, Mingyang Li, Fajing Liu, Xiaofeng Wang, Xiaohai He, Chao Ren</sub> | TCSVT 2026 | [Paper](https://doi.org/10.1109/TCSVT.2026.3745786) | [Code](https://github.com/TxpHome/SASFormer) |
 | IRCDG: Adaptive all-in-one image restoration via component-divided guidance<br><sub>Wei Sun, Xinbo Gao, Haotian Li, Yibao Zhao, Xueling Chen, Zhiqiang Hou, Yanning Zhang</sub> | PR 2026 | [Paper](https://doi.org/10.1016/j.patcog.2026.114488) |  |
 | Towards maximizing feature efficiency: All-in-one image restoration via radial basis attention<br><sub>Cheol Hoon Park, Hyun Duck Choi</sub> | PR 2026 | [Paper](https://doi.org/10.1016/j.patcog.2025.112815) | [Code](https://github.com/towardsDLCV/RBaIR) |
@@ -145,6 +148,7 @@
 | ClearAIR: A Human-Visual-Perception-Inspired All-in-One Image Restoration<br><sub>Xu Zhang, Huan Zhang, Guoli Wang, Qian Zhang, Lefei Zhang</sub> | AAAI 2026 | [Paper](https://arxiv.org/abs/2601.02763) | [Code](https://github.com/House-yuyu/ClearAIR) |
 | Gradient as Conditions: Rethinking HOG for All-in-one Image Restoration<br><sub>Jiawei Wu, Zhifei Yang, Zhe Wang, Zhi Jin</sub> | AAAI 2026 | [Paper](https://arxiv.org/abs/2504.09377) | [Code](https://github.com/Fire-friend/HOGformer) |
 | EndoIR: Degradation-Agnostic All-in-One Endoscopic Image Restoration via Noise-Aware Routing Diffusion<br><sub>Tong Chen, Xinyu Ma, Long Bai, Wenyang Wang, Yue Sun, Luping Zhou</sub> | AAAI 2026 | [Paper](https://arxiv.org/abs/2511.05873) | [Code](https://github.com/DavisMeee/EndoIR) |
+| What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration<br><sub>Dongheon Lee, DongJae Lee, Sewhan Chun, Chanseul Cho, Youngwook Kim, Youngmin Ro, Yonghyun Jeong</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.33636) | [Code](https://github.com/dslisleedh/HiGLR) |
 | PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration<br><sub>Zhaocheng Yu, Kui Jiang, Jing Cao, Yiang Chen, Xiaocheng Feng, Junjun Jiang, Xianming Liu</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.24915) |  |
 | Beyond Additive Composition: Interventional Modeling of State-Dependent Cross-Degradation Responses for Composite Image Restoration<br><sub>Zongda Tang, Jie Feng, Wenda Zhao, Mingtao Feng, Yuping Liang, Ronghua Shang, Weisheng Dong</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.23889) |  |
 | ExplicitIR: Explicit Spatial Policy Fields for All-in-One Image Restoration<br><sub>Dezhi Zhang, Shangrong Yang, Yudong Liang, Wenjian Wang</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.22222) |  |

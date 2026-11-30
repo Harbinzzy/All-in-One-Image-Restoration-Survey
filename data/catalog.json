@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "repository": "https://github.com/Harbinzzy/All-in-One-Image-Restoration-Survey",
-  "paperCount": 293,
+  "paperCount": 297,
   "papers": [
     {
       "title": "Unified-Width Adaptive Dynamic Network for All-In-One Image Restoration",
@@ -11,6 +11,30 @@
       "year": 2027,
       "paper": "https://doi.org/10.1016/j.ins.2026.123974",
       "code": "https://github.com/xuyimin0926/U-WADN"
+    },
+    {
+      "title": "SFPrompt: Spatial-frequency dual prompting for lightweight all-in-one medical image restoration",
+      "authors": "Ziyu Liu, Mingyu Liu, Huicen Guo, Xueyu Geng, Qiucen Li, Yuning Cui",
+      "venue": "PR 2026",
+      "year": 2026,
+      "paper": "https://doi.org/10.1016/j.patcog.2026.115327",
+      "code": ""
+    },
+    {
+      "title": "AllFreqNet: A unified frequency-enhanced all-in-one framework for medical image restoration",
+      "authors": "Zhouxian Lu, Xiangyun Hu, Pengwei Dong, Yunfei Zha, Jian Yao, Bo Su",
+      "venue": "Knowledge-Based Systems 2026",
+      "year": 2026,
+      "paper": "https://doi.org/10.1016/j.knosys.2026.116882",
+      "code": ""
+    },
+    {
+      "title": "DocDUR-Net: Degradation-Aware Unified Document Image Restoration",
+      "authors": "Haowei Xu, Peirong Zhang, Xuhan Zheng, Lianwen Jin",
+      "venue": "ICIG 2026",
+      "year": 2026,
+      "paper": "https://link.springer.com/chapter/10.1007/978-981-92-7192-4_21",
+      "code": ""
     },
     {
       "title": "SASFormer: Stage-Aware Selective Attention Transformer for All-in-One Blind Image Restoration",
@@ -779,6 +803,14 @@
       "year": 2026,
       "paper": "https://arxiv.org/abs/2511.05873",
       "code": "https://github.com/DavisMeee/EndoIR"
+    },
+    {
+      "title": "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration",
+      "authors": "Dongheon Lee, DongJae Lee, Sewhan Chun, Chanseul Cho, Youngwook Kim, Youngmin Ro, Yonghyun Jeong",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2611.33636",
+      "code": "https://github.com/dslisleedh/HiGLR"
     },
     {
       "title": "PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration",
