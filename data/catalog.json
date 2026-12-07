@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "repository": "https://github.com/Harbinzzy/All-in-One-Image-Restoration-Survey",
-  "paperCount": 297,
+  "paperCount": 301,
   "papers": [
     {
       "title": "Unified-Width Adaptive Dynamic Network for All-In-One Image Restoration",
@@ -11,6 +11,22 @@
       "year": 2027,
       "paper": "https://doi.org/10.1016/j.ins.2026.123974",
       "code": "https://github.com/xuyimin0926/U-WADN"
+    },
+    {
+      "title": "DocPure: Prompt-Free Unified Document Restoration via Degradation-Aware Structure-Guided Wavelet Modulation",
+      "authors": "Lingming Su, Wanglong Lu, Tao Wang, Kaihao Zhang, Nan Zhang, Liyan An, Hanli Zhao",
+      "venue": "TCSVT 2026",
+      "year": 2026,
+      "paper": "https://doi.org/10.1109/TCSVT.2026.3720433",
+      "code": "https://github.com/LingmingSSS/DocPure"
+    },
+    {
+      "title": "Interactive All-in-One Image Restoration and Fusion",
+      "authors": "Bing Cao, Qiang Zhang, Xingxin Xu, Pengfei Zhu",
+      "venue": "IJCAI 2026",
+      "year": 2026,
+      "paper": "https://ijcai.org/proceedings/2026/105",
+      "code": ""
     },
     {
       "title": "SFPrompt: Spatial-frequency dual prompting for lightweight all-in-one medical image restoration",
@@ -803,6 +819,22 @@
       "year": 2026,
       "paper": "https://arxiv.org/abs/2511.05873",
       "code": "https://github.com/DavisMeee/EndoIR"
+    },
+    {
+      "title": "OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation",
+      "authors": "Seungho Choi, Sanglim Han, Victoria Vesna, Jihyong Oh",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2611.40957",
+      "code": "https://github.com/CMLab-Korea/arXiv-OTTER"
+    },
+    {
+      "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration",
+      "authors": "Zihao He, Songhua Liu",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2611.28836",
+      "code": "https://github.com/RedRoman/Omni-H3"
     },
     {
       "title": "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration",
@@ -1662,7 +1694,7 @@
     },
     {
       "title": "Boosting All-in-One Image Restoration via Self-Improved Privilege Learning",
-      "authors": "",
+      "authors": "Gang Wu, Junjun Jiang, Kui Jiang, Xianming Liu",
       "venue": "arXiv",
       "year": 2025,
       "paper": "https://arxiv.org/abs/2505.24207",
