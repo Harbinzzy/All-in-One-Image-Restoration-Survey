@@ -1,9 +1,25 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "repository": "https://github.com/Harbinzzy/All-in-One-Image-Restoration-Survey",
-  "paperCount": 301,
+  "paperCount": 309,
   "papers": [
+    {
+      "title": "Fidelity-Aware Diffusion for All-in-One Image Restoration",
+      "authors": "Yan-Ting Chen, Yu-Syuan Xu, Hao-Wei Chen, Hsien-Kai Kuo, Chun-Yi Lee",
+      "venue": "AAAI 2027",
+      "year": 2027,
+      "paper": "",
+      "code": "https://github.com/pithreeone/FADIR"
+    },
+    {
+      "title": "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer",
+      "authors": "Lingchen Sun, Rongyuan Wu, Xiangtao Kong, Jixin Zhao, Qiaosi Yi, Yujing Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang",
+      "venue": "AAAI 2027",
+      "year": 2027,
+      "paper": "https://arxiv.org/abs/2608.16793",
+      "code": "https://github.com/csslc/PixRestore"
+    },
     {
       "title": "Unified-Width Adaptive Dynamic Network for All-In-One Image Restoration",
       "authors": "Yimin Xu, Nanxi Gao, Zhongyun Shan, Fei Chao, Rongrong Ji",
@@ -11,6 +27,14 @@
       "year": 2027,
       "paper": "https://doi.org/10.1016/j.ins.2026.123974",
       "code": "https://github.com/xuyimin0926/U-WADN"
+    },
+    {
+      "title": "CurrIR: Task Curriculum Learning for All-in-One Image Restoration",
+      "authors": "Chenyang Wang, Junjun Jiang, Xingyu Hu, Xianming Liu, Liqiang Nie",
+      "venue": "TPAMI 2026",
+      "year": 2026,
+      "paper": "https://doi.org/10.1109/TPAMI.2026.3760225",
+      "code": ""
     },
     {
       "title": "DocPure: Prompt-Free Unified Document Restoration via Degradation-Aware Structure-Guided Wavelet Modulation",
@@ -821,12 +845,44 @@
       "code": "https://github.com/DavisMeee/EndoIR"
     },
     {
+      "title": "CLEMENS: Controllable Learning for Multi-Degradation Image Restoration and Enhancement with Selectivity",
+      "authors": "Qiyu Yang, Fayang Liu, Tingyu Yang, Yuchen Zhang, Yuan Cheng, Xiaoyun Yuan",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2612.12441",
+      "code": ""
+    },
+    {
+      "title": "DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration",
+      "authors": "Qifan Li, Binbin Song, Yuchen Li, Yi Zheng, Kanglin Ning, Yuhuan Lu, Jiantao Zhou, Xiaopeng Fan",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2612.09680",
+      "code": "https://github.com/QifanLi-vilab/DirMamba"
+    },
+    {
+      "title": "R³: Region-Relation Reasoning for All-in-One Image Restoration",
+      "authors": "Jiazhe Wei, Kangbiao Shi, Pengwei Zhang, Wei Dong, Haofei Qian, Peng Wu, Axi Niu",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2612.08933",
+      "code": ""
+    },
+    {
       "title": "OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation",
       "authors": "Seungho Choi, Sanglim Han, Victoria Vesna, Jihyong Oh",
       "venue": "arXiv",
       "year": 2026,
       "paper": "https://arxiv.org/abs/2611.40957",
       "code": "https://github.com/CMLab-Korea/arXiv-OTTER"
+    },
+    {
+      "title": "CFANet: Learning Conflict-Free Weather Adapters for All-Weather Image Restoration",
+      "authors": "Minglong Xue, Wenchao Yan, Guoan Guan, Palaiahnakote Shivakumara, Yirui Wu",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2611.29257",
+      "code": ""
     },
     {
       "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration",
@@ -843,6 +899,22 @@
       "year": 2026,
       "paper": "https://arxiv.org/abs/2611.33636",
       "code": "https://github.com/dslisleedh/HiGLR"
+    },
+    {
+      "title": "SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement",
+      "authors": "Yijian Wang, Qingsen Yan, Weiyu Zhou, Mingde Zhang, Axi Niu, Haokui Zhang, Jiantao Zhou",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2611.27285",
+      "code": ""
+    },
+    {
+      "title": "RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration",
+      "authors": "Weiyu Zhou, Jiacong Tang, Tao Hu, Axi Niu, Jinqiu Sun, Peng Wu, Wei Dong, Qingsen Yan",
+      "venue": "arXiv",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2611.26179",
+      "code": ""
     },
     {
       "title": "PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration",
@@ -1019,14 +1091,6 @@
       "year": 2026,
       "paper": "https://arxiv.org/abs/2608.20141",
       "code": ""
-    },
-    {
-      "title": "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer",
-      "authors": "Lingchen Sun, Rongyuan Wu, Xiangtao Kong, Jixin Zhao, Qiaosi Yi, Yujing Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang",
-      "venue": "arXiv",
-      "year": 2026,
-      "paper": "https://arxiv.org/abs/2608.16793",
-      "code": "https://github.com/csslc/PixRestore"
     },
     {
       "title": "SpikeRestormer: Towards Energy-Efficient All-in-One Image Restoration via Unified Event Reasoning",

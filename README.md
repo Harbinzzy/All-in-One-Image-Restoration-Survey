@@ -44,11 +44,14 @@
 ### 2027
 | Paper | Venue | Link | Code |
 |-------|--------|------|------|
+| Fidelity-Aware Diffusion for All-in-One Image Restoration<br><sub>Yan-Ting Chen, Yu-Syuan Xu, Hao-Wei Chen, Hsien-Kai Kuo, Chun-Yi Lee</sub> | AAAI 2027 |  | [Code](https://github.com/pithreeone/FADIR) |
+| PixRestore: Unified Image Restoration via Pixel Diffusion Transformer<br><sub>Lingchen Sun, Rongyuan Wu, Xiangtao Kong, Jixin Zhao, Qiaosi Yi, Yujing Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang</sub> | AAAI 2027 | [Paper](https://arxiv.org/abs/2608.16793) | [Code](https://github.com/csslc/PixRestore) |
 | Unified-Width Adaptive Dynamic Network for All-In-One Image Restoration<br><sub>Yimin Xu, Nanxi Gao, Zhongyun Shan, Fei Chao, Rongrong Ji</sub> | Information Sciences 2027 | [Paper](https://doi.org/10.1016/j.ins.2026.123974) | [Code](https://github.com/xuyimin0926/U-WADN) |
 
 ### 2026
 | Paper | Venue | Link | Code |
 |-------|--------|------|------|
+| CurrIR: Task Curriculum Learning for All-in-One Image Restoration<br><sub>Chenyang Wang, Junjun Jiang, Xingyu Hu, Xianming Liu, Liqiang Nie</sub> | TPAMI 2026 | [Paper](https://doi.org/10.1109/TPAMI.2026.3760225) |  |
 | DocPure: Prompt-Free Unified Document Restoration via Degradation-Aware Structure-Guided Wavelet Modulation<br><sub>Lingming Su, Wanglong Lu, Tao Wang, Kaihao Zhang, Nan Zhang, Liyan An, Hanli Zhao</sub> | TCSVT 2026 | [Paper](https://doi.org/10.1109/TCSVT.2026.3720433) | [Code](https://github.com/LingmingSSS/DocPure) |
 | Interactive All-in-One Image Restoration and Fusion<br><sub>Bing Cao, Qiang Zhang, Xingxin Xu, Pengfei Zhu</sub> | IJCAI 2026 | [Paper](https://ijcai.org/proceedings/2026/105) |  |
 | SFPrompt: Spatial-frequency dual prompting for lightweight all-in-one medical image restoration<br><sub>Ziyu Liu, Mingyu Liu, Huicen Guo, Xueyu Geng, Qiucen Li, Yuning Cui</sub> | PR 2026 | [Paper](https://doi.org/10.1016/j.patcog.2026.115327) |  |
@@ -150,9 +153,15 @@
 | ClearAIR: A Human-Visual-Perception-Inspired All-in-One Image Restoration<br><sub>Xu Zhang, Huan Zhang, Guoli Wang, Qian Zhang, Lefei Zhang</sub> | AAAI 2026 | [Paper](https://arxiv.org/abs/2601.02763) | [Code](https://github.com/House-yuyu/ClearAIR) |
 | Gradient as Conditions: Rethinking HOG for All-in-one Image Restoration<br><sub>Jiawei Wu, Zhifei Yang, Zhe Wang, Zhi Jin</sub> | AAAI 2026 | [Paper](https://arxiv.org/abs/2504.09377) | [Code](https://github.com/Fire-friend/HOGformer) |
 | EndoIR: Degradation-Agnostic All-in-One Endoscopic Image Restoration via Noise-Aware Routing Diffusion<br><sub>Tong Chen, Xinyu Ma, Long Bai, Wenyang Wang, Yue Sun, Luping Zhou</sub> | AAAI 2026 | [Paper](https://arxiv.org/abs/2511.05873) | [Code](https://github.com/DavisMeee/EndoIR) |
+| CLEMENS: Controllable Learning for Multi-Degradation Image Restoration and Enhancement with Selectivity<br><sub>Qiyu Yang, Fayang Liu, Tingyu Yang, Yuchen Zhang, Yuan Cheng, Xiaoyun Yuan</sub> | arXiv | [Paper](https://arxiv.org/abs/2612.12441) |  |
+| DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration<br><sub>Qifan Li, Binbin Song, Yuchen Li, Yi Zheng, Kanglin Ning, Yuhuan Lu, Jiantao Zhou, Xiaopeng Fan</sub> | arXiv | [Paper](https://arxiv.org/abs/2612.09680) | [Code](https://github.com/QifanLi-vilab/DirMamba) |
+| R³: Region-Relation Reasoning for All-in-One Image Restoration<br><sub>Jiazhe Wei, Kangbiao Shi, Pengwei Zhang, Wei Dong, Haofei Qian, Peng Wu, Axi Niu</sub> | arXiv | [Paper](https://arxiv.org/abs/2612.08933) |  |
 | OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation<br><sub>Seungho Choi, Sanglim Han, Victoria Vesna, Jihyong Oh</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.40957) | [Code](https://github.com/CMLab-Korea/arXiv-OTTER) |
+| CFANet: Learning Conflict-Free Weather Adapters for All-Weather Image Restoration<br><sub>Minglong Xue, Wenchao Yan, Guoan Guan, Palaiahnakote Shivakumara, Yirui Wu</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.29257) |  |
 | Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration<br><sub>Zihao He, Songhua Liu</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.28836) | [Code](https://github.com/RedRoman/Omni-H3) |
 | What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration<br><sub>Dongheon Lee, DongJae Lee, Sewhan Chun, Chanseul Cho, Youngwook Kim, Youngmin Ro, Yonghyun Jeong</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.33636) | [Code](https://github.com/dslisleedh/HiGLR) |
+| SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement<br><sub>Yijian Wang, Qingsen Yan, Weiyu Zhou, Mingde Zhang, Axi Niu, Haokui Zhang, Jiantao Zhou</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.27285) |  |
+| RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration<br><sub>Weiyu Zhou, Jiacong Tang, Tao Hu, Axi Niu, Jinqiu Sun, Peng Wu, Wei Dong, Qingsen Yan</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.26179) |  |
 | PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration<br><sub>Zhaocheng Yu, Kui Jiang, Jing Cao, Yiang Chen, Xiaocheng Feng, Junjun Jiang, Xianming Liu</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.24915) |  |
 | Beyond Additive Composition: Interventional Modeling of State-Dependent Cross-Degradation Responses for Composite Image Restoration<br><sub>Zongda Tang, Jie Feng, Wenda Zhao, Mingtao Feng, Yuping Liang, Ronghua Shang, Weisheng Dong</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.23889) |  |
 | ExplicitIR: Explicit Spatial Policy Fields for All-in-One Image Restoration<br><sub>Dezhi Zhang, Shangrong Yang, Yudong Liang, Wenjian Wang</sub> | arXiv | [Paper](https://arxiv.org/abs/2611.22222) |  |
@@ -175,7 +184,6 @@
 | Efficient All-in-One Weather Restoration using Spectral Harmonization<br><sub>Paula Garrido-Mellado, Daniel Feijoo, Yuning Cui, Alvaro Garcia, Marcos V. Conde</sub> | arXiv | [Paper](https://arxiv.org/abs/2609.02839) |  |
 | Uncertainty-Guided Adverse Weather Restoration via Gated Transformer Network<br><sub>Zheke Jin, Yuning Cui, Tianle Jin, Alois Knoll, Hu Cao</sub> | arXiv | [Paper](https://arxiv.org/abs/2609.02434) |  |
 | DPC-Net: Dual-Prior Collaborative Network for All-in-One Image Restoration<br><sub>Zhaokun He, Kangbiao Shi, Axi Niu, Jian Jin, Peng Wu, Wei Dong, Qingsen Yan</sub> | arXiv | [Paper](https://arxiv.org/abs/2608.20141) |  |
-| PixRestore: Unified Image Restoration via Pixel Diffusion Transformer<br><sub>Lingchen Sun, Rongyuan Wu, Xiangtao Kong, Jixin Zhao, Qiaosi Yi, Yujing Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang</sub> | arXiv | [Paper](https://arxiv.org/abs/2608.16793) | [Code](https://github.com/csslc/PixRestore) |
 | SpikeRestormer: Towards Energy-Efficient All-in-One Image Restoration via Unified Event Reasoning<br><sub>Shengkai Hu, Jie Shao, Jiaqi Ma, Xu Zhang, Keying Wu, Qilu Zhu, Beihang Song, Jun Wan</sub> | arXiv | [Paper](https://arxiv.org/abs/2608.02290) |  |
 | MoCRA: Mixture of Compositional Rank-1 Atoms for 4K All-in-One Video Restoration<br><sub>Yongcong Wang, Pu Wang, Hingchin Chen, Runci Bai, Yucheng Xin, Chen Wu, Chengchao Shen, Guangwei Gao, Siyuan Yao, Pengwen Dai, Zhuoran Zheng</sub> | arXiv | [Paper](https://arxiv.org/abs/2608.01829) |  |
 | Causal-AgentIR: Self-Evolving Causal Memory for Adaptive Image Restoration Agents<br><sub>Hu Gao, Yulong Chen, Lizhuang Ma</sub> | arXiv | [Paper](https://arxiv.org/abs/2607.21125) |  |
